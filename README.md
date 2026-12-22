@@ -3,7 +3,7 @@
 [![Vue 3](https://img.shields.io/badge/Vue.js-3.5-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)](https://vuejs.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 [![Vite](https://img.shields.io/badge/Vite-6.3-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
-[![Release](https://img.shields.io/badge/Release-v3.0.9-0284c7?style=for-the-badge)](https://cmretailos.vercel.app/)
+[![Release](https://img.shields.io/badge/Release-v3.1.0-0284c7?style=for-the-badge)](https://cmretailos.vercel.app/)
 
 The official web portal and download center for **CM RetailOS** — the modern hybrid retail operating system and Point of Sale (POS) engineered by **Christopher Muheki** and **CM Studios UG** in Kampala, Uganda.
 
