@@ -47,7 +47,7 @@ function copyStaticSiteAssets() {
     'brand-logo.png',
     'brand-logo.webp',
     'favicon-180.png',
-    'CM-RETAIL-OS-INSTALLER-v3.0.9.exe',
+    'CM-RETAIL-OS-INSTALLER-v3.1.0.exe',
     'CM-RetailOS-User-Guide.pdf',
     'CM-SheetViewer-Setup-1.0.1.exe',
     'cmsheetviewer.png',

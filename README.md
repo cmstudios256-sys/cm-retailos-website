@@ -19,7 +19,7 @@ The official web portal and download center for **CM RetailOS** — the modern h
 ## 📱 Platform Availability
 - **Smartphones (iOS & Android)**: ✅ Ready & available (instant zero-install PWA)
 - **Tablets (iPadOS & Android Tablets)**: ✅ Ready & available
-- **Windows PC (Desktop & Laptop)**: ✅ 100% offline-first Windows installer (`CM-RETAIL-OS-INSTALLER-v3.0.9.exe`)
+- **Windows PC (Desktop & Laptop)**: ✅ 100% offline-first Windows installer (`CM-RETAIL-OS-INSTALLER-v3.1.0.exe`)
 - **Desktop Online Web**: ⏳ In active engineering
 
 ---
