@@ -6,8 +6,7 @@
   // Anti-flash execution
   try {
     const saved = localStorage.getItem('cm_retailos_theme');
-    const prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
-    if (saved === 'light' || (!saved && prefersLight)) {
+    if (saved === 'light') {
       document.documentElement.setAttribute('data-theme', 'light');
     } else {
       document.documentElement.setAttribute('data-theme', 'dark');

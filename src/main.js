@@ -6,8 +6,10 @@ const pageTemplates = {
   home: () => import('./pages/home.html?raw'),
   download: () => import('./pages/download.html?raw'),
   about: () => import('./pages/about.html?raw'),
-  setup: () => import('./pages/setup.html?raw'),
-  guide: () => import('./pages/guide.html?raw')
+  'online-desktop': () => import('./pages/online-desktop.html?raw'),
+  'offline-desktop': () => import('./pages/offline-desktop.html?raw'),
+  'mobile-versions': () => import('./pages/mobile-versions.html?raw'),
+  'user-guide': () => import('./pages/user-guide.html?raw')
 };
 
 const root = document.getElementById('root');

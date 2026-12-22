@@ -11,8 +11,10 @@ const pageTemplates = {
   home: 'home.html',
   download: 'download.html',
   about: 'about.html',
-  setup: 'setup.html',
-  guide: 'guide.html'
+  'online-desktop': 'online-desktop.html',
+  'offline-desktop': 'offline-desktop.html',
+  'mobile-versions': 'mobile-versions.html',
+  'user-guide': 'user-guide.html'
 };
 
 function prerenderPageContent() {
@@ -76,8 +78,10 @@ export default defineConfig({
         home: path.join(root, 'index.html'),
         download: path.join(root, 'download.html'),
         about: path.join(root, 'About.html'),
-        setup: path.join(root, 'How to Setup.html'),
-        guide: path.join(root, 'User Guide.html')
+        onlineDesktop: path.join(root, 'online-desktop.html'),
+        offlineDesktop: path.join(root, 'offline-desktop.html'),
+        mobileVersions: path.join(root, 'mobile-versions.html'),
+        userGuide: path.join(root, 'user-guide.html')
       }
     }
   }
