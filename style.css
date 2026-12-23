@@ -7243,6 +7243,11 @@ html.js .reveal.in {
     align-self: center;
   }
 
+  .online-device-composite img {
+    object-fit: contain !important;
+    object-position: center;
+  }
+
   .online-device-laptop {
     bottom: 2%;
     left: 0;
