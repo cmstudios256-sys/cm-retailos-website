@@ -7182,6 +7182,12 @@ html.js .reveal.in {
     order: 1;
     margin-top: 18px;
     align-self: center;
+    min-height: clamp(500px, 55vw, 560px);
+  }
+
+  .online-device-composite img {
+    object-fit: contain !important;
+    object-position: center;
   }
 
   .hero.online-priority .hero-actions {
@@ -7280,6 +7286,12 @@ html.js .reveal.in {
   .online-phone-light {
     right: auto;
     left: 39%;
+  }
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+  .hero.online-priority .online-device-gallery {
+    min-height: clamp(500px, 110vw, 560px);
   }
 }
 
