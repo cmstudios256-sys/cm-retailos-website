@@ -21,11 +21,12 @@
 
 * **Founder**: **Christopher Muheki**
 * **Role**: Founder, System Architect & Self-Taught Software Engineer
-* **Direct Contact Numbers**: `+256 759 604799` | `+256 761 598636`
+* **Known As**: PapaCM; Chris Mapeesa / Mapeesa (a nickname his piano students gave him)
+* **Direct Contact Numbers**: `+256 759 604799` | `+256 761 598636` | `+256 784 510491`
 * **Studio Location**: Kampala, Uganda
 
 ### Founder Profile & Background
-Christopher Muheki is a self-taught software engineer, systems designer, and multidisciplinary technologist. His engineering methodology merges systems architecture, UI/UX aesthetics, visual design, cinematography, audio engineering, and desktop computing to create resilient, high-performance retail software tailored specifically for African commerce.
+Christopher Muheki, also known as PapaCM, Chris Mapeesa, or Mapeesa, is a self-taught software engineer, systems designer, and multidisciplinary technologist. His former piano students gave him the nickname Mapeesa. His engineering methodology merges systems architecture, UI/UX aesthetics, visual design, cinematography, audio engineering, and desktop computing to create resilient, high-performance retail software tailored specifically for African commerce.
 
 ### The Origin Story (For Website Narrative)
 African retail environments face distinct challenges: frequent electrical grid flickers, erratic internet connections, cash-heavy transactions, and mobile money dominance. 
@@ -107,7 +108,7 @@ The web agent can showcase these modules on the website:
 │  4. FOUNDER SPOTLIGHT                                       │
 │     - Portrait of Christopher Muheki                        │
 │     - Founder bio & engineering philosophy                  │
-│     - Direct studio contact numbers (+256 759 604799)      │
+│     - Direct studio contact numbers (all three listed above)│
 ├─────────────────────────────────────────────────────────────┤
 │  5. FOUR CORE VALUE PILLARS                                 │
 │     - 1. Offline-First Resilience (0% downtime)             │

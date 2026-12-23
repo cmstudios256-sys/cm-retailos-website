@@ -346,6 +346,8 @@ Every page features a unified `@graph` JSON-LD payload connecting Google's Knowl
   - *CM Studios UG*
   - *Christopher Muheki*
   - *Christopher Muheki software engineer*
+  - *Chris Mapeesa*
+  - *Mapeesa*
   - *Offline POS Uganda*
   - *Retail operating system Kampala*
 
