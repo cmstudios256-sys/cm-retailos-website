@@ -346,8 +346,6 @@ Every page features a unified `@graph` JSON-LD payload connecting Google's Knowl
   - *CM Studios UG*
   - *Christopher Muheki*
   - *Christopher Muheki software engineer*
-  - *Chris Mapeesa*
-  - *Mapeesa*
   - *Offline POS Uganda*
   - *Retail operating system Kampala*
 
@@ -398,7 +396,7 @@ c:\Users\cmstu\Desktop\cm retailos website\
    - Sitemap submitted at `https://cmretailos.vercel.app/sitemap.xml`.
    - Core URLs indexed for rapid discovery (`/`, `/About`, `/download`, `/User Guide`, `/How to Setup`).
 2. **Customer Onboarding & WhatsApp Sales Pipeline**:
-   - Interactive WhatsApp modal embedded on all download and contact CTA buttons directly routes customer inquiries to the Kampala support desk at `+256 759 604799`.
+   - Optional WhatsApp inquiry modal uses the phone number configured on its contact link.
 3. **Distribution Integrity**:
    - Binaries hosted locally on the root file structure for instant direct download without intermediate third-party advertising or download counters.
 

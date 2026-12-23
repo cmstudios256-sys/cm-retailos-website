@@ -52,7 +52,7 @@ function initThemeToggle() {
    Prompts visitor for Name & Service, then launches WhatsApp
    ========================================================= */
 function initWhatsAppModal() {
-  const waLinks = document.querySelectorAll('a[href*="wa.me/256759604799"], a[aria-label="WhatsApp"]');
+  const waLinks = document.querySelectorAll('a[href*="wa.me/"]');
   if (!waLinks.length) return;
 
   function ensureModal() {
@@ -168,7 +168,7 @@ function initWhatsAppModal() {
       e.preventDefault();
       const name = nameInput.value.trim();
       const service = serviceSelect.value;
-      const phone = '256759604799';
+      const phone = form.dataset.phone;
 
       let message = '';
       if (name) {
@@ -185,8 +185,9 @@ function initWhatsAppModal() {
     return backdrop;
   }
 
-  function openModal() {
+  function openModal(phone) {
     const backdrop = ensureModal();
+    backdrop.querySelector('#waForm').dataset.phone = phone;
     backdrop.classList.add('active');
     document.body.style.overflow = 'hidden';
     const nameInput = backdrop.querySelector('#waVisitorName');
@@ -198,7 +199,9 @@ function initWhatsAppModal() {
   waLinks.forEach(link => {
     link.addEventListener('click', (e) => {
       e.preventDefault();
-      openModal();
+      const phone = new URL(link.href).pathname.split('/').filter(Boolean).pop();
+      if (!phone) return;
+      openModal(phone);
     });
   });
 }
