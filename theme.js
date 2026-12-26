@@ -6,12 +6,10 @@
   // Anti-flash execution
   try {
     const saved = localStorage.getItem('cm_retailos_theme');
-    if (saved === 'light') {
-      document.documentElement.setAttribute('data-theme', 'light');
-    } else {
-      document.documentElement.setAttribute('data-theme', 'dark');
-    }
-  } catch (e) {}
+    document.documentElement.setAttribute('data-theme', saved === 'dark' ? 'dark' : 'light');
+  } catch (e) {
+    document.documentElement.setAttribute('data-theme', 'light');
+  }
 })();
 
 function initThemeToggle() {
@@ -34,13 +32,13 @@ function initThemeToggle() {
     updateAria(theme);
   }
 
-  const currentTheme = document.documentElement.getAttribute('data-theme') || 'dark';
+  const currentTheme = document.documentElement.getAttribute('data-theme') || 'light';
   updateAria(currentTheme);
 
   themeToggles.forEach(btn => {
     btn.addEventListener('click', (e) => {
       e.stopPropagation();
-      const current = document.documentElement.getAttribute('data-theme') || 'dark';
+      const current = document.documentElement.getAttribute('data-theme') || 'light';
       const next = current === 'light' ? 'dark' : 'light';
       setTheme(next);
     });
